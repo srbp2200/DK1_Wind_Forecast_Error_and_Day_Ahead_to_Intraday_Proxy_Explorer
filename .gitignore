@@ -1,0 +1,20 @@
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated data artifacts (keep tracked sample/schema docs if any)
+data/raw/
+data/processed/
+*.parquet
+
+# Editors / OS
+.DS_Store
+Thumbs.db
